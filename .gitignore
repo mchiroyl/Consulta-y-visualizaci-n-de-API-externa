@@ -1,0 +1,32 @@
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs / temporales
+*.log
+*.tmp
+*.temp
+
+# Archivos comprimidos / exportados
+*.zip
+*.rar
+*.7z
+
+# Entregables externos (no subir)
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.mp4
+*.mov
+
+# Configuración/entorno (si se agregara tooling)
+.env
+
+# Builds (si en el futuro usas bundlers)
+dist/
+build/
+out/
